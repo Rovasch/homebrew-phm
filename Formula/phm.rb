@@ -1,17 +1,17 @@
 class Phm < Formula
   desc "Fast PHP version manager for macOS"
   homepage "https://github.com/Rovasch/phm"
-  version "0.2.5"
+  version "0.3.0"
   license "MIT"
 
   on_arm do
     url "https://github.com/Rovasch/phm/releases/download/v#{version}/phm-aarch64-apple-darwin.tar.gz"
-    sha256 "dbe609bf03137b7a083ca6b3aa7c1b3c63533fe2e59d607bc69eb808fe3bc7de"
+    sha256 "64a859a762cae1050e1bf0abdcb09edc3bf0d35032b6c73a5d00396743fd2e2c"
   end
 
   on_intel do
     url "https://github.com/Rovasch/phm/releases/download/v#{version}/phm-x86_64-apple-darwin.tar.gz"
-    sha256 "98efc529469739fa8ba9dd840d0b3802f7b8581d6f803c18f7d1cc4d87e7f4c4"
+    sha256 "15276ba69206f1b682ea5354b1983940d61e44cd1cdfac28ee58511a59f40ebd"
   end
 
   def install
